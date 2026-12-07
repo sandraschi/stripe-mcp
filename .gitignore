@@ -42,3 +42,7 @@ data/
 .idea/
 .vscode/
 *.swp
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
